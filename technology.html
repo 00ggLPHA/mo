@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>قسم التكنولوجيا - جسر التعلم</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;900&family=Almarai:wght@300;400;700;800&family=Tajawal:wght@300;400;500;700;800&family=Changa:wght@300;400;600;700;800&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <i class="fas fa-graduation-cap"></i>
+                <a href="index.html" style="text-decoration: none; color: inherit;"><span data-ar="جسر التعلم" data-en="Learning Bridge">جسر التعلم</span></a>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" data-ar="الرئيسية" data-en="Home">الرئيسية</a></li>
+                <li><a href="technology.html" data-ar="التكنولوجيا" data-en="Technology">التكنولوجيا</a></li>
+                <li><a href="gamedesign.html" data-ar="تصميم الألعاب" data-en="Game Design">تصميم الألعاب</a></li>
+                <li><a href="sports.html" data-ar="الفنون الرياضية" data-en="Sports Arts">الفنون الرياضية</a></li>
+                <li><a href="webdev.html" data-ar="تصميم المواقع" data-en="Web Development">تصميم المواقع</a></li>
+                <li><a href="settings.html" data-ar="الإعدادات" data-en="Settings">الإعدادات</a></li>
+                <li><a href="developer.html" data-ar="المطور" data-en="Developer">المطور</a></li>
+                <li><a href="reviews.html" data-ar="الآراء" data-en="Reviews">الآراء</a></li>
+                <li><a href="support.html" data-ar="الدعم" data-en="Support">الدعم</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="lang-toggle" id="langToggle">
+                    <i class="fas fa-language"></i>
+                    <span>EN</span>
+                </button>
+                <button class="profile-btn" id="profileBtn">
+                    <i class="fas fa-user"></i>
+                </button>
+                <button class="menu-toggle" id="menuToggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Technology Section -->
+    <section id="technology" class="technology-section" style="padding-top: 100px;">
+        <div class="container">
+            <h2 class="section-title" data-ar="قسم التكنولوجيا" data-en="Technology Section">قسم التكنولوجيا</h2>
+            <div class="tech-intro">
+                <p data-ar="استكشف عالم التكنولوجيا الحديثة من خلال دورات شاملة في البرمجة، الأمن السيبراني، وتكنولوجيا المعلومات. تعلم من الصفر إلى الاحتراف." data-en="Explore the world of modern technology through comprehensive courses in programming, cybersecurity, and information technology. Learn from scratch to professional level.">
+                    استكشف عالم التكنولوجيا الحديثة من خلال دورات شاملة في البرمجة، الأمن السيبراني، وتكنولوجيا المعلومات. تعلم من الصفر إلى الاحتراف.
+                </p>
+            </div>
+
+            <!-- Technology Statistics -->
+            <div class="tech-stats">
+                <h3 data-ar="إحصائيات التكنولوجيا في الأردن" data-en="Technology Statistics in Jordan">إحصائيات التكنولوجيا في الأردن</h3>
+                <div class="stats-source">
+                    <p data-ar="المصدر: البنك الدولي" data-en="Source: World Bank">المصدر: <a href="https://data.worldbank.org/country/jordan" target="_blank">البنك الدولي</a></p>
+                </div>
+                <div class="charts-container">
+                    <div class="chart-card">
+                        <h4 data-ar="نسبة استخدام الإنترنت" data-en="Internet Usage Rate">نسبة استخدام الإنترنت</h4>
+                        <div class="progress-bar">
+                            <div class="progress-fill" data-progress="85" style="width: 85%">
+                                <span>85%</span>
+                            </div>
+                        </div>
+                        <p class="chart-note" data-ar="حسب بيانات البنك الدولي 2023" data-en="According to World Bank 2023 data">حسب بيانات البنك الدولي 2023</p>
+                    </div>
+                    <div class="chart-card">
+                        <h4 data-ar="نسبة الطلاب في التعليم التقني" data-en="Students in Technical Education">نسبة الطلاب في التعليم التقني</h4>
+                        <div class="progress-bar">
+                            <div class="progress-fill" data-progress="42" style="width: 42%">
+                                <span>42%</span>
+                            </div>
+                        </div>
+                        <p class="chart-note" data-ar="حسب بيانات البنك الدولي 2023" data-en="According to World Bank 2023 data">حسب بيانات البنك الدولي 2023</p>
+                    </div>
+                    <div class="chart-card">
+                        <h4 data-ar="نمو قطاع التكنولوجيا" data-en="Technology Sector Growth">نمو قطاع التكنولوجيا</h4>
+                        <div class="progress-bar">
+                            <div class="progress-fill" data-progress="68" style="width: 68%">
+                                <span>68%</span>
+                            </div>
+                        </div>
+                        <p class="chart-note" data-ar="حسب بيانات البنك الدولي 2023" data-en="According to World Bank 2023 data">حسب بيانات البنك الدولي 2023</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Technology Courses -->
+            <div class="courses-grid">
+                <div class="course-card">
+                    <div class="course-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <h3 data-ar="دورات البرمجة" data-en="Programming Courses">دورات البرمجة</h3>
+                    <p data-ar="تعلم البرمجة من الأساسيات إلى المستوى المتقدم" data-en="Learn programming from basics to advanced level">تعلم البرمجة من الأساسيات إلى المستوى المتقدم</p>
+                    <button class="btn-course" data-ar="ابدأ التعلم" data-en="Start Learning">ابدأ التعلم</button>
+                </div>
+                <div class="course-card">
+                    <div class="course-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3 data-ar="الأمن السيبراني" data-en="Cybersecurity">الأمن السيبراني</h3>
+                    <p data-ar="تعلم حماية الأنظمة والشبكات من الصفر" data-en="Learn to protect systems and networks from scratch">تعلم حماية الأنظمة والشبكات من الصفر</p>
+                    <button class="btn-course" data-ar="ابدأ التعلم" data-en="Start Learning">ابدأ التعلم</button>
+                </div>
+                <div class="course-card">
+                    <div class="course-icon">
+                        <i class="fas fa-server"></i>
+                    </div>
+                    <h3 data-ar="تكنولوجيا المعلومات" data-en="Information Technology">تكنولوجيا المعلومات</h3>
+                    <p data-ar="إدارة الشبكات والأنظمة" data-en="Network and system management">إدارة الشبكات والأنظمة</p>
+                    <button class="btn-course" data-ar="ابدأ التعلم" data-en="Start Learning">ابدأ التعلم</button>
+                </div>
+            </div>
+
+            <!-- Kali Linux Section -->
+            <div class="kali-section">
+                <h3 data-ar="تعلم كالي لينكس من الصفر" data-en="Learn Kali Linux from Scratch">تعلم كالي لينكس من الصفر</h3>
+                <div class="kali-content">
+                    <div class="kali-info">
+                        <p data-ar="كالي لينكس هو توزيعة لينكس مبنية على دبيان ومصممة خصيصاً للأمن السيبراني واختبار الاختراق. في هذا القسم سوف تتعلم كيفية تثبيت واستخدام كالي لينكس خطوة بخطوة." data-en="Kali Linux is a Debian-based Linux distribution designed specifically for cybersecurity and penetration testing. In this section, you will learn how to install and use Kali Linux step by step.">
+                            كالي لينكس هو توزيعة لينكس مبنية على دبيان ومصممة خصيصاً للأمن السيبراني واختبار الاختراق. في هذا القسم سوف تتعلم كيفية تثبيت واستخدام كالي لينكس خطوة بخطوة.
+                        </p>
+                        <div class="download-links">
+                            <a href="https://www.kali.org/get-kali/#kali-installer-images" target="_blank" class="download-btn">
+                                <i class="fas fa-download"></i>
+                                <span data-ar="تحميل كالي لينكس" data-en="Download Kali Linux">تحميل كالي لينكس</span>
+                            </a>
+                            <a href="https://www.virtualbox.org/wiki/Downloads" target="_blank" class="download-btn">
+                                <i class="fas fa-cube"></i>
+                                <span data-ar="تحميل VirtualBox" data-en="Download VirtualBox">تحميل VirtualBox</span>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="kali-steps">
+                        <div class="step-item">
+                            <div class="step-number">1</div>
+                            <h4 data-ar="تحميل كالي لينكس" data-en="Download Kali Linux">تحميل كالي لينكس</h4>
+                            <p data-ar="قم بتحميل النسخة المناسبة من الموقع الرسمي" data-en="Download the appropriate version from the official website">قم بتحميل النسخة المناسبة من الموقع الرسمي</p>
+                        </div>
+                        <div class="step-item">
+                            <div class="step-number">2</div>
+                            <h4 data-ar="تثبيت VirtualBox" data-en="Install VirtualBox">تثبيت VirtualBox</h4>
+                            <p data-ar="قم بتثبيت VirtualBox لإنشاء بيئة افتراضية" data-en="Install VirtualBox to create a virtual environment">قم بتثبيت VirtualBox لإنشاء بيئة افتراضية</p>
+                        </div>
+                        <div class="step-item">
+                            <div class="step-number">3</div>
+                            <h4 data-ar="إنشاء الآلة الافتراضية" data-en="Create Virtual Machine">إنشاء الآلة الافتراضية</h4>
+                            <p data-ar="قم بإنشاء آلة افتراضية جديدة وتثبيت كالي لينكس" data-en="Create a new virtual machine and install Kali Linux">قم بإنشاء آلة افتراضية جديدة وتثبيت كالي لينكس</p>
+                        </div>
+                        <div class="step-item">
+                            <div class="step-number">4</div>
+                            <h4 data-ar="بدء التعلم" data-en="Start Learning">بدء التعلم</h4>
+                            <p data-ar="ابدأ في تعلم الأدوات والأوامر الأساسية" data-en="Start learning basic tools and commands">ابدأ في تعلم الأدوات والأوامر الأساسية</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Cybersecurity Tools -->
+            <div class="tools-section">
+                <h3 data-ar="أدوات الأمن السيبراني" data-en="Cybersecurity Tools">أدوات الأمن السيبراني</h3>
+                <div class="tools-grid">
+                    <div class="tool-card">
+                        <i class="fas fa-terminal"></i>
+                        <h4>Nmap</h4>
+                        <p data-ar="أداة فحص الشبكات" data-en="Network scanning tool">أداة فحص الشبكات</p>
+                        <a href="https://nmap.org/download.html" target="_blank" class="tool-link">
+                            <i class="fas fa-external-link-alt"></i>
+                            <span data-ar="تحميل" data-en="Download">تحميل</span>
+                        </a>
+                    </div>
+                    <div class="tool-card">
+                        <i class="fas fa-bug"></i>
+                        <h4>Wireshark</h4>
+                        <p data-ar="محلل حركة الشبكة" data-en="Network traffic analyzer">محلل حركة الشبكة</p>
+                        <a href="https://www.wireshark.org/download.html" target="_blank" class="tool-link">
+                            <i class="fas fa-external-link-alt"></i>
+                            <span data-ar="تحميل" data-en="Download">تحميل</span>
+                        </a>
+                    </div>
+                    <div class="tool-card">
+                        <i class="fas fa-key"></i>
+                        <h4>Metasploit</h4>
+                        <p data-ar="إطار اختبار الاختراق" data-en="Penetration testing framework">إطار اختبار الاختراق</p>
+                        <a href="https://github.com/rapid7/metasploit-framework" target="_blank" class="tool-link">
+                            <i class="fas fa-external-link-alt"></i>
+                            <span data-ar="تحميل" data-en="Download">تحميل</span>
+                        </a>
+                    </div>
+                    <div class="tool-card">
+                        <i class="fas fa-shield-alt"></i>
+                        <h4>Burp Suite</h4>
+                        <p data-ar="أداة اختبار تطبيقات الويب" data-en="Web application testing tool">أداة اختبار تطبيقات الويب</p>
+                        <a href="https://portswigger.net/burp/communitydownload" target="_blank" class="tool-link">
+                            <i class="fas fa-external-link-alt"></i>
+                            <span data-ar="تحميل" data-en="Download">تحميل</span>
+                        </a>
+                    </div>
+                    <div class="tool-card">
+                        <i class="fas fa-lock"></i>
+                        <h4>John the Ripper</h4>
+                        <p data-ar="أداة كسر كلمات المرور" data-en="Password cracking tool">أداة كسر كلمات المرور</p>
+                        <a href="https://github.com/openwall/john" target="_blank" class="tool-link">
+                            <i class="fas fa-external-link-alt"></i>
+                            <span data-ar="تحميل" data-en="Download">تحميل</span>
+                        </a>
+                    </div>
+                    <div class="tool-card">
+                        <i class="fas fa-search"></i>
+                        <h4>Aircrack-ng</h4>
+                        <p data-ar="أداة اختبار أمان Wi-Fi" data-en="Wi-Fi security testing tool">أداة اختبار أمان Wi-Fi</p>
+                        <a href="https://www.aircrack-ng.org/" target="_blank" class="tool-link">
+                            <i class="fas fa-external-link-alt"></i>
+                            <span data-ar="تحميل" data-en="Download">تحميل</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Technology Benefits -->
+            <div class="benefits-section">
+                <h3 data-ar="فوائد التكنولوجيا في المدارس" data-en="Benefits of Technology in Schools">فوائد التكنولوجيا في المدارس</h3>
+                <div class="benefits-grid">
+                    <div class="benefit-card">
+                        <i class="fas fa-graduation-cap"></i>
+                        <h4 data-ar="تحسين التعلم" data-en="Enhanced Learning">تحسين التعلم</h4>
+                        <p data-ar="التكنولوجيا تجعل التعلم أكثر تفاعلية وجاذبية" data-en="Technology makes learning more interactive and engaging">التكنولوجيا تجعل التعلم أكثر تفاعلية وجاذبية</p>
+                    </div>
+                    <div class="benefit-card">
+                        <i class="fas fa-users"></i>
+                        <h4 data-ar="التعاون" data-en="Collaboration">التعاون</h4>
+                        <p data-ar="تسهيل التعاون بين الطلاب والمعلمين" data-en="Facilitating collaboration between students and teachers">تسهيل التعاون بين الطلاب والمعلمين</p>
+                    </div>
+                    <div class="benefit-card">
+                        <i class="fas fa-chart-line"></i>
+                        <h4 data-ar="تطوير المهارات" data-en="Skill Development">تطوير المهارات</h4>
+                        <p data-ar="تطوير المهارات التقنية المطلوبة في سوق العمل" data-en="Developing technical skills required in the job market">تطوير المهارات التقنية المطلوبة في سوق العمل</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Profile Modal -->
+    <div id="profileModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2 data-ar="البروفايل الشخصي" data-en="Personal Profile">البروفايل الشخصي</h2>
+            <div class="profile-form">
+                <div class="form-group">
+                    <label data-ar="الاسم" data-en="Name">الاسم</label>
+                    <input type="text" id="profileName" placeholder="أدخل اسمك">
+                </div>
+                <div class="form-group">
+                    <label data-ar="البريد الإلكتروني" data-en="Email">البريد الإلكتروني</label>
+                    <input type="email" id="profileEmail" placeholder="example@email.com">
+                </div>
+                <div class="form-group">
+                    <label data-ar="التخصص" data-en="Specialization">التخصص</label>
+                    <select id="profileSpecialization">
+                        <option value="tech" data-ar="تكنولوجيا" data-en="Technology">تكنولوجيا</option>
+                        <option value="gamedesign" data-ar="تصميم ألعاب" data-en="Game Design">تصميم ألعاب</option>
+                        <option value="sports" data-ar="رياضة" data-en="Sports">رياضة</option>
+                        <option value="webdev" data-ar="برمجة" data-en="Programming">برمجة</option>
+                    </select>
+                </div>
+                <button class="btn-save-profile" data-ar="حفظ" data-en="Save">حفظ</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3 data-ar="جسر التعلم" data-en="Learning Bridge">جسر التعلم</h3>
+                    <p data-ar="منصة تعليمية شاملة للتكنولوجيا والرياضة" data-en="Comprehensive educational platform for technology and sports">منصة تعليمية شاملة للتكنولوجيا والرياضة</p>
+                </div>
+                <div class="footer-section">
+                    <h4 data-ar="روابط سريعة" data-en="Quick Links">روابط سريعة</h4>
+                    <ul>
+                        <li><a href="index.html" data-ar="الرئيسية" data-en="Home">الرئيسية</a></li>
+                        <li><a href="technology.html" data-ar="التكنولوجيا" data-en="Technology">التكنولوجيا</a></li>
+                        <li><a href="webdev.html" data-ar="تصميم المواقع" data-en="Web Development">تصميم المواقع</a></li>
+                        <li><a href="support.html" data-ar="الدعم" data-en="Support">الدعم</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4 data-ar="تواصل معنا" data-en="Contact Us">تواصل معنا</h4>
+                    <a href="https://www.instagram.com/1_.1.1_.1/?igsh=N2tpMmJuMWNrOWJ5#" target="_blank" class="social-link">
+                        <i class="fab fa-instagram"></i>
+                        <span>Instagram</span>
+                    </a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p data-ar="© 2024 جسر التعلم. جميع الحقوق محفوظة." data-en="© 2024 Learning Bridge. All rights reserved.">© 2024 جسر التعلم. جميع الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
